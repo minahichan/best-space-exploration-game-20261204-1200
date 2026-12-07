@@ -1,0 +1,51 @@
+/* Starlight Surveyor — page chrome around the game canvas.
+   The game itself draws everything on the canvas; this only centres it
+   on a dark page and keeps the hint text readable. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #03060f;
+  color: #dfe9ff;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  width: 1280px;
+  max-width: 100vw;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #22304f;
+  border-radius: 6px;
+  background: #050914;
+  cursor: crosshair;
+}
+
+canvas:focus {
+  outline: 2px solid #7fd4ff;
+  outline-offset: 2px;
+}
+
+.hint {
+  margin: 10px 2px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #93a5c8;
+}
